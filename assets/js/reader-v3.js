@@ -40,7 +40,7 @@ function destroyBook() {
 async function bookFormat(book) {
   if (book?.format?.width && book?.format?.height) return book.format;
   if (rackV3.formatCache.has(book.id)) return rackV3.formatCache.get(book.id);
-  const sample = (book.sequence || []).find((x) => x.type === 'image' && x.src);
+  const sample = (book.sequence || []).find((x) => x.type === 'image' && x.src && x.role !== 'front-cover') || (book.sequence || []).find((x) => x.type === 'image' && x.src);
   const fallback = { width: 900, height: 1200 };
   if (!sample) return fallback;
   const result = await new Promise((resolve) => {
@@ -160,7 +160,7 @@ async function renderPhysicalBook() {
     minHeight: Math.min(120, bounds.height),
     maxHeight: bounds.height,
     maxShadowOpacity: .58,
-    showCover: false,
+    showCover: state.book.sequence[0]?.role === 'front-cover',
     mobileScrollSupport: false,
     usePortrait: true,
     autoSize: false,

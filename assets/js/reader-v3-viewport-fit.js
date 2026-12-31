@@ -90,7 +90,7 @@
       height: bounds.height,
       size: 'fixed',
       maxShadowOpacity: .58,
-      showCover: false,
+      showCover: state.book.sequence[0]?.role === 'front-cover',
       mobileScrollSupport: false,
       usePortrait: !bounds.spread,
       autoSize: false,

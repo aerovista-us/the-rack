@@ -438,14 +438,14 @@
           "focusRegions": [
             {
               "x": 0.0097,
-              "y": 0.0,
+              "y": 0,
               "w": 0.4847,
               "h": 0.3317,
               "label": "Dashboard stuck"
             },
             {
               "x": 0.5036,
-              "y": 0.0,
+              "y": 0,
               "w": 0.4838,
               "h": 0.3317,
               "label": "Phone stuck"
@@ -516,44 +516,44 @@
           "title": "Page 13",
           "focusRegions": [
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.001,
-              "w": 1.0,
+              "w": 1,
               "h": 0.1533,
               "label": "Ten"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.1562,
-              "w": 1.0,
+              "w": 1,
               "h": 0.1489,
               "label": "Nine and eight"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.3076,
-              "w": 1.0,
+              "w": 1,
               "h": 0.1476,
               "label": "Seven and six"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.4578,
-              "w": 1.0,
+              "w": 1,
               "h": 0.1435,
               "label": "Five"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.6038,
-              "w": 1.0,
+              "w": 1,
               "h": 0.1537,
               "label": "Four and three"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.76,
-              "w": 1.0,
+              "w": 1,
               "h": 0.2156,
               "label": "Two and one"
             }
@@ -566,9 +566,9 @@
           "title": "Page 14",
           "focusRegions": [
             {
-              "x": 0.0,
-              "y": 0.0,
-              "w": 1.0,
+              "x": 0,
+              "y": 0,
+              "w": 1,
               "h": 0.9651,
               "label": "Rupture spread left half"
             }
@@ -581,9 +581,9 @@
           "title": "Page 15",
           "focusRegions": [
             {
-              "x": 0.0,
-              "y": 0.0,
-              "w": 1.0,
+              "x": 0,
+              "y": 0,
+              "w": 1,
               "h": 0.9651,
               "label": "Rupture spread right half"
             }
@@ -733,23 +733,23 @@
           "title": "Page 20",
           "focusRegions": [
             {
-              "x": 0.0,
-              "y": 0.0,
-              "w": 1.0,
+              "x": 0,
+              "y": 0,
+              "w": 1,
               "h": 0.2873,
               "label": "Electrical tear begins"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.293,
-              "w": 1.0,
+              "w": 1,
               "h": 0.2689,
               "label": "Doorway forms"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.5676,
-              "w": 1.0,
+              "w": 1,
               "h": 0.414,
               "label": "Old world inside doorway / Home"
             }
@@ -841,23 +841,23 @@
           "title": "Page 23",
           "focusRegions": [
             {
-              "x": 0.0,
-              "y": 0.0,
-              "w": 1.0,
+              "x": 0,
+              "y": 0,
+              "w": 1,
               "h": 0.2921,
               "label": "Doorway shivers"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.2978,
-              "w": 1.0,
+              "w": 1,
               "h": 0.261,
               "label": "Doorway collapses"
             },
             {
-              "x": 0.0,
+              "x": 0,
               "y": 0.5587,
-              "w": 1.0,
+              "w": 1,
               "h": 0.4229,
               "label": "He remains / wrong dawn begins"
             }
@@ -870,9 +870,9 @@
           "title": "Page 24",
           "focusRegions": [
             {
-              "x": 0.0,
-              "y": 0.0,
-              "w": 1.0,
+              "x": 0,
+              "y": 0,
+              "w": 1,
               "h": 0.9816,
               "label": "Wrong-side morning end splash"
             },
@@ -903,8 +903,8 @@
       "featured": false,
       "creator": "Vespera Publishing",
       "description": "A remodeler, one bathroom, and an unreasonable number of ways for a normal workday to go sideways.",
-      "cover": "content/remodel-sos/pages/001.png",
-      "shareImage": "https://therack.aerovista.us/content/remodel-sos/pages/001.png",
+      "cover": "content/remodel-sos/pages/00-cover-front.webp",
+      "shareImage": "https://therack.aerovista.us/content/remodel-sos/pages/00-cover-front.webp",
       "shareUrl": "read/remodel-sos-volume-1/",
       "readerMode": "book",
       "spreadMode": "auto",
@@ -919,6 +919,23 @@
         "jobsite"
       ],
       "sequence": [
+        {
+          "type": "image",
+          "src": "content/remodel-sos/pages/00-cover-front.webp",
+          "alt": "Remodel S.O.S. — Volume 1 front cover",
+          "title": "Front cover",
+          "role": "front-cover",
+          "turn": "rigid",
+          "focusRegions": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 1,
+              "h": 1,
+              "label": "Front cover"
+            }
+          ]
+        },
         {
           "type": "video",
           "src": "content/remodel-sos/video/00_sos.mp4",
@@ -1024,7 +1041,8 @@
           "alt": "Unexpected deliveries",
           "title": "Unexpected deliveries"
         }
-      ]
+      ],
+      "sequenceRevision": 1
     },
     {
       "id": "omotl-issue-1",
